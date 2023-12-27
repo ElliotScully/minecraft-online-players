@@ -1,1 +1,1 @@
-discord_bot_token =
+discord_bot_token = "REDACTED_DISCORD_TOKEN"
